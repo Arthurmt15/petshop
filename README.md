@@ -40,4 +40,3 @@ dotnet build backend/PetCare.Api/PetCare.Api.csproj
 ```
 
 Ainda não há projeto de testes automatizados; não considere o build como substituto para testes funcionais ou de segurança.
-# petshop
