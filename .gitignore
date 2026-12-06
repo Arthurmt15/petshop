@@ -1,0 +1,10 @@
+node_modules/
+node_modules.partial/
+package-lock.partial.json
+dist/
+.angular/
+**/bin/
+**/obj/
+.env
+.env.*
+!.env.example
